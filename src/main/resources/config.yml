@@ -1,0 +1,21 @@
+# คูลดาวน์ (วินาที)
+cooldown:
+  skill1: 3
+  skill2: 15
+  skill3: 2
+
+skill1:
+  launch-velocity: 1.0          # ยิ่งมากยิ่งพุ่งสูง/แรง
+  fall-protection-seconds: 6    # กันดาเมจตกหลังใช้สกิล (0 = ปิด)
+
+skill2:
+  radius: 5.0
+  duration-ticks: 100       # 100 = 5 วินาที
+  strike-interval-ticks: 20 # เช็คสายฟ้าทุกกี่ tick
+  strike-chance: 0.6        # โอกาสผ่าต่อเป้าหมายต่อครั้ง (ไม่ต่อเนื่อง)
+
+skill3:
+  kills-required: 5
+
+ceremony:
+  seconds: 300   # หลังคราฟ Mace จะลอยเหนือโต๊ะนานกี่วินาทีก่อนดรอป (300 = 5 นาที)
